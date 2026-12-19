@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T18:56:38+00:00",
+  "generated_at": "2026-12-19T18:27:51+00:00",
   "purpose": "Compact factual context for AI. Prefer this before raw/session data.",
   "semantics": {
     "primary_activity": {
@@ -22,7 +22,7 @@
       "calories": null,
       "distance_km": 2.08
     },
-    "days_since_any_activity": 133,
+    "days_since_any_activity": 134,
     "latest_primary_activity": {
       "id": 9223370255325028807,
       "date": "2026-06-15 20:51:49",
@@ -34,7 +34,7 @@
       "calories": null,
       "distance_km": 0.0
     },
-    "days_since_primary_activity": 186
+    "days_since_primary_activity": 187
   },
   "windows": {
     "7": {
@@ -81,18 +81,18 @@
     },
     "365": {
       "all": {
-        "sessions": 18,
-        "total_minutes": 620.0,
-        "median_session_minutes": 40.3,
-        "avg_hr": 121.9,
-        "hr_coverage_percent": 77.8
+        "sessions": 17,
+        "total_minutes": 572.0,
+        "median_session_minutes": 40.1,
+        "avg_hr": 121.5,
+        "hr_coverage_percent": 76.5
       },
       "primary": {
-        "sessions": 16,
-        "total_minutes": 548.8,
-        "median_session_minutes": 40.3,
-        "avg_hr": 123.3,
-        "hr_coverage_percent": 75.0
+        "sessions": 15,
+        "total_minutes": 500.7,
+        "median_session_minutes": 40.1,
+        "avg_hr": 123.0,
+        "hr_coverage_percent": 73.3
       }
     }
   },
